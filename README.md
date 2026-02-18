@@ -13,7 +13,7 @@
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/mpsc-tool.git](https://github.com/YOUR_USERNAME/mpsc-tool.git)
+    git clone [git clone https://github.com/Levhomep/MpSc-1.0---Precision-Screenshot-Tool.git)
     cd mpsc-tool
     ```
 
