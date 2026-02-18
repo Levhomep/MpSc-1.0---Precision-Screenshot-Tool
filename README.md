@@ -14,7 +14,7 @@
 1.  **Clone the repository:**
     ```bash
     git clone [git clone https://github.com/Levhomep/MpSc-1.0---Precision-Screenshot-Tool.git)
-    cd mpsc-tool
+    cd MpSc-1.0---Precision-Screenshot-Tool
     ```
 
 2.  **Install dependencies:**
